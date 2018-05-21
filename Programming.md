@@ -1,5 +1,5 @@
-General programming principles
-******************************
+# General programming principles
+
 
 - Don't Repeat Youself (DRY)
 - Keep It Simple Stupid (KISS)
