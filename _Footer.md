@@ -1,0 +1,1 @@
+https://enterprisecraftsmanship.com/2015/09/02/cohesion-coupling-difference/
