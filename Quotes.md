@@ -9,3 +9,5 @@
 > Worrying is the one game in which if you guess right, you don’t get any satisfaction out of your smartness.
 
 > Worry Doesn’t Pay Dividends
+
+> Marcus Aurelius said that the best revenge “was to not be like that.” Epictetus said that when we get offended we are “complicit” with the offender. Seneca said that getting angry at someone else is like trying to return a kick to a mule or a bite to a dog—it’s pointless. 
