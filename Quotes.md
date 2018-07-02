@@ -11,3 +11,5 @@
 > Worry Doesn’t Pay Dividends
 
 > Marcus Aurelius said that the best revenge “was to not be like that.” Epictetus said that when we get offended we are “complicit” with the offender. Seneca said that getting angry at someone else is like trying to return a kick to a mule or a bite to a dog—it’s pointless. 
+
+> Bismarck famously observed that while any fool can learn by experience, he preferred to learn from the experience of others
