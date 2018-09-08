@@ -17,3 +17,5 @@
 > Denken ist ein einsames Geschäft.
 
 > Arma de Chekhov
+
+> Deus mandou seu filho único em uma missão suicida, e todos gostamos dele porque nos deu árvores
